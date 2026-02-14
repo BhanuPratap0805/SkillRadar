@@ -2,6 +2,8 @@
 
 > **SkillRadar** is an AI-Powered Session Recommendation Engine built for [TimeTappers.com](https://timetappers.com/) — a live sessions marketplace where professionals and students share knowledge.
 
+### 🌐 [Live Demo → https://skillradar-hcro.onrender.com](https://skillradar-hcro.onrender.com/)
+
 ## 📋 Business Case
 
 On a live sessions marketplace, users struggle to discover relevant sessions from hundreds of listings. This AI-powered recommendation engine solves the **cold-start discovery problem** by:
@@ -52,8 +54,8 @@ Session Corpus → TF-IDF Matrix ───┘
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/timetappers-ai.git
-cd timetappers-ai
+git clone https://github.com/BhanuPratap0805/SkillRadar.git
+cd SkillRadar
 
 # Install dependencies
 pip install -r requirements.txt
